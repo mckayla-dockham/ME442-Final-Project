@@ -1,13 +1,13 @@
-# ME442-Final-Project
+# ME442 Final Project
 Robotic Bartender Using a Kinova Gen3 Lite
 
 **McKayla Dockham** · Intro to Robotics, Fall 2026
-Team: Jack Johnston, Charlie Kley, McKayla Dockham, Kalkidan Behailu
+Team: Kalkidan Behailu, McKayla Dockham, Jack Johnston, Charlie Kley
 
 **My role: computer vision**
 
 <p align="center">
-  <img src="pour-tipping.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
+  <img src="robot_still.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
 </p>
 
 ## Project overview
@@ -31,7 +31,7 @@ In Gazebo, I used a simulated RGB-D camera. The pipeline:
 3. Converts that point into the robot's `base_link` frame through TF.
 
 <p align="center">
-  <img src="images/your_image_detected.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
+  <img src="images/pour-tipping.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
 </p>
 
 ### On the real arm
@@ -44,7 +44,7 @@ On the real robot, we used only the color stream from an overhead RealSense came
 - **Debug tools.** `check` and `snap` commands, plus a debug mode, print every color blob and save tinted mask images. Most of the bugs I found (wrong color ranges, left/right flips, parallax) only became obvious once I could see annotated images.
 
 <p align="center">
-  <img src="images/realsense_detections.png" alt="RealSense frame with numbered calibration dots and each detected drink labeled with its table position" width="640">
+  <img src="images/your_image_detected.png" alt="RealSense frame with numbered calibration dots and each detected drink labeled with its table position" width="640">
   <br><em>Real RealSense frame: the six numbered calibration dots and each detected object with its estimated table position.</em>
 </p>
 
