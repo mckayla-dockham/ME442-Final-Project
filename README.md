@@ -7,7 +7,7 @@ Team: Jack Johnston, Charlie Kley, McKayla Dockham, Kalkidan Behailu
 **My role: computer vision**
 
 <p align="center">
-  <img src="images/pour-tipping.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
+  <img src="pour-tipping.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
 </p>
 
 ## Project overview
