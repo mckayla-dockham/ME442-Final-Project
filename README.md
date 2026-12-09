@@ -52,7 +52,7 @@ On the real robot, we used only the color stream from an overhead RealSense came
 
 - **Lighting.** The lab's dim, greenish light shifted the colors, so I retuned the HSV ranges from real camera frames.
 - **Parallax.** The camera stand could not point straight down, so I added the bottom-edge correction described above.
-- **Yellow.** The yellow paint on the PLA bottle was the hardest color to detect reliably, so for the final runs we pinned the yellow bottle to its taped spot.
+- **Yellow Paint Detection.** The yellow paint on the PLA bottle was the hardest color to detect reliably, so for the final runs we pinned the yellow bottle to its taped spot.
 - **Integration.** To absorb the remaining camera error, the team added an "arrange" step: before pouring, the arm picks up each drink from where the camera saw it and sets it down on an exact spot.
 
 ## What I'd improve
@@ -74,4 +74,4 @@ On the real robot, we used only the color stream from an overhead RealSense came
 | `color_detection.py` | HSV color masks and blob detection |
 | `drink_detector.py`, `drink_camera.py` | Simulated RGB-D pipeline: depth deprojection and TF to `base_link` |
 
-\
+
