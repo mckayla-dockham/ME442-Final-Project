@@ -58,7 +58,7 @@ On the real robot, we used only the color stream from an overhead RealSense came
 ## What I'd improve
 
 - Use a higher-quality RGB-D camera, mounted higher and pointing straight down to remove parallax.
-- Print the bottles in solid colored filament instead of painting them, for more consistent detection.
+- Print the bottles in solid colored filament instead of painting them, for more consistent detection and less sticking to the gripper.
 
 ## What I learned
 
@@ -67,7 +67,6 @@ On the real robot, we used only the color stream from an overhead RealSense came
 
 ## Code
 
-The vision code is in the ROS 2 package `initial` (`ros2_ws/src/initial/initial/scripts/`):
 
 | File | Purpose |
 | --- | --- |
@@ -75,9 +74,4 @@ The vision code is in the ROS 2 package `initial` (`ros2_ws/src/initial/initial/
 | `color_detection.py` | HSV color masks and blob detection |
 | `drink_detector.py`, `drink_camera.py` | Simulated RGB-D pipeline: depth deprojection and TF to `base_link` |
 
-Run the calibration and a detection check on the real camera:
-
-```bash
-python3 -m initial.scripts.webcam_table calibrate --camera 4
-python3 -m initial.scripts.webcam_table check --camera 4 --debug
-```
+\
