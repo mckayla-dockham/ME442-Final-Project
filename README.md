@@ -31,7 +31,7 @@ In Gazebo, I used a simulated RGB-D camera. The pipeline:
 3. Converts that point into the robot's `base_link` frame through TF.
 
 <p align="center">
-  <img src="images/pour-tipping.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
+  <img src="pour-tipping.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
 </p>
 
 ### On the real arm
@@ -44,7 +44,7 @@ On the real robot, we used only the color stream from an overhead RealSense came
 - **Debug tools.** `check` and `snap` commands, plus a debug mode, print every color blob and save tinted mask images. Most of the bugs I found (wrong color ranges, left/right flips, parallax) only became obvious once I could see annotated images.
 
 <p align="center">
-  <img src="images/your_image_detected.png" alt="RealSense frame with numbered calibration dots and each detected drink labeled with its table position" width="640">
+  <img src="your_image_detected.png" alt="RealSense frame with numbered calibration dots and each detected drink labeled with its table position" width="640">
   <br><em>Real RealSense frame: the six numbered calibration dots and each detected object with its estimated table position.</em>
 </p>
 
