@@ -12,7 +12,7 @@ Team: Kalkidan Behailu, McKayla Dockham, Jack Johnston, Charlie Kley
 
 ## Project overview
 
-We built a robot bartender. A customer types an order in plain language, such as "an orange drink please." A small local language model matches the order to a recipe and reads it back for confirmation. Then the Kinova Gen3 Lite arm pours each colored ingredient (red, yellow or blue) into a green mixing cup, stirs it with a spoon, and returns to its starting pose. Orange is red + yellow, purple is red + blue, and green is blue + yellow.
+We built a robotic bartender. A customer types an order in plain language, such as "an orange drink please." A small local language model matches the order to a recipe and reads it back for confirmation. Then the Kinova Gen3 Lite arm pours each colored ingredient (red, yellow or blue) into a green mixing cup, stirs it with a spoon, and returns to its starting pose. Orange is red + yellow, purple is red + blue, and green is blue + yellow.
 
 We built and tested the full behavior in Gazebo with MoveIt 2 first, then moved it to the real arm. On the real arm, the robot made two different drinks successfully, twice each.
 
