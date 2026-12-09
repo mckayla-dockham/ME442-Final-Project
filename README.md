@@ -7,7 +7,7 @@ Team: Jack Johnston, Charlie Kley, McKayla Dockham, Kalkidan Behailu
 **My role: computer vision**
 
 <p align="center">
-  <img src="images/robot_pouring.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
+  <img src="images/pour-tipping.png" alt="The Kinova Gen3 Lite pouring a red ingredient into the green mixing cup" width="320">
 </p>
 
 ## Project overview
@@ -31,7 +31,7 @@ In Gazebo, I used a simulated RGB-D camera. The pipeline:
 3. Converts that point into the robot's `base_link` frame through TF.
 
 <p align="center">
-  <img src="images/gazebo_camera_view.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
+  <img src="images/your_image_detected.png" alt="Simulated RGB-D camera view of the colored bottles in Gazebo" width="420">
 </p>
 
 ### On the real arm
